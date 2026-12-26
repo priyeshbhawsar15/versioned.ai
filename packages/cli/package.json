@@ -23,7 +23,7 @@
     "express": "^4.19.2",
     "js-yaml": "^4.1.0",
     "open": "^10.1.0",
-    "openai": "^4.52.0",
+    "openai": "^7.82.1",
     "@anthropic-ai/sdk": "^0.24.0",
     "@aws-sdk/client-bedrock-runtime": "^3.600.0",
     "ollama": "^0.5.0",
